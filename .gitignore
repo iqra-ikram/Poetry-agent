@@ -1,0 +1,30 @@
+# 🔐 Environment files (API keys, secrets)
+.env
+
+# 🐍 Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# 📦 Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# 📁 VSCode settings
+.vscode/
+
+# 💾 System files
+.DS_Store
+Thumbs.db
+
+# 🧪 Test and log files
+*.log
+*.sqlite3
+*.db
+
+# 🔄 Streamlit cache (optional)
+.streamlit/
+
